@@ -2,5 +2,5 @@ server/node_modules/
 server/data/
 node_modules
 
+.env*
 !.env.example
-config.bat
